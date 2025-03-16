@@ -16,4 +16,4 @@ The user can either enter foreign cabinets or create his own. The cabinet may br
 
 ## Contents
 * [(Sub)Cabinets](https://github.com/clevartist/Cabineterria/wiki/Cabinets)
-* [Building Cabinets](https://github.com/clevartist/Cabineterria/wiki/Building%20Cabinets)
+* [Building Cabinets](https://github.com/clevartist/Cabineterria/wiki/Building-Cabinets)
