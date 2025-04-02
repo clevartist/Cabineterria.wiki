@@ -34,4 +34,4 @@
 {{{        while current:}}}
 {{{            path.insert(0, current.name)}}}
 {{{            current = current.parent}}}
-{{{        return '/'.join(path){{{}}}}}}
+{{{        return '/'.join(path)}}}
