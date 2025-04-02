@@ -1,4 +1,4 @@
-  `class CabinetModel(models.Model):
+<pre>class CabinetModel(models.Model):
     name = models.CharField(max_length=100)
     description = models.TextField(blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
@@ -33,4 +33,4 @@
             path.insert(0, current.name)
             current = current.parent
         return '/'.join(path)
-`
+</pre>
